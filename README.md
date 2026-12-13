@@ -1,3 +1,7 @@
+
+
+
+
 <p align="center">
   <img src="hero_banner.svg" alt="Physics-Informed Breast Cancer Thermography Hero" width="100%" />
 </p>
@@ -12,13 +16,7 @@
 
 ## Video Explainer & Visual Proof
 
-<p align="center">
-  <a href="explainer_demo.mp4">
-    <img src="explainer_preview.gif" alt="Watch 4:3 Architecture Explainer (click for full MP4 with audio)" width="85%" />
-  </a>
-</p>
-
-> *Click the preview above to open the full 4:3 (`1280×960`) Ligne-Claire explainer video ([`explainer_demo.mp4`](explainer_demo.mp4)) with handpan audio.*
+https://github.com/user-attachments/assets/fad5d1c2-253f-4b4e-99cb-97fca347160b
 
 <p align="center">
   <img src="performance_metrics.svg" alt="Validation and Clinical Correlation Summary" width="100%" />
