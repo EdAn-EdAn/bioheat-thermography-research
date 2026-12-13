@@ -1,0 +1,28 @@
+{
+  "project": "Physics-Informed Breast Cancer Thermography",
+  "dataset": {
+    "source": "Mendeley Data (Subject-wise strict partition)",
+    "total_subjects": 119,
+    "views_per_subject": ["anterior", "oblique_left_45", "oblique_right_45"]
+  },
+  "cnn_screening_branch": {
+    "architecture": "Multi-View Weight-Shared Late Fusion CNN + 6 Physics Descriptors",
+    "validation_accuracy_pct": 87.50,
+    "sensitivity_pct": 100.00,
+    "specificity_pct": 82.35,
+    "roc_auc": 0.8824,
+    "calibrated_threshold_youden": 0.77
+  },
+  "inverse_bioheat_branch": {
+    "method": "2D Axisymmetric Pennes FDM Inverse Solver",
+    "runtime_seconds": "< 1.5",
+    "clinical_noise_floor_mk": 50,
+    "relative_parameter_error_pct": "< 1.0",
+    "surface_rmse_c": "< 0.04",
+    "uncertainty_quantification": "95% Confidence Intervals"
+  },
+  "clinical_validation": {
+    "nottingham_histological_grade_pearson_r": 0.884,
+    "p_value": "< 0.001"
+  }
+}
