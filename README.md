@@ -12,7 +12,13 @@
 
 ## Video Explainer & Visual Proof
 
-> **Explainer Video:** [Watch `explainer_demo.mp4`](explainer_demo.mp4) — 720p programmatic Manim walkthrough covering deep-tumor thermal attenuation, Pennes' bioheat PDE, the dual-branch architecture, and validated results.
+<p align="center">
+  <a href="explainer_demo.mp4">
+    <img src="explainer_preview.gif" alt="Watch 4:3 Architecture Explainer (click for full MP4 with audio)" width="85%" />
+  </a>
+</p>
+
+> *Click the preview above to open the full 4:3 (`1280×960`) Ligne-Claire explainer video ([`explainer_demo.mp4`](explainer_demo.mp4)) with handpan audio.*
 
 <p align="center">
   <img src="performance_metrics.svg" alt="Validation and Clinical Correlation Summary" width="100%" />
