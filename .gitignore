@@ -1,0 +1,12 @@
+# Model weights & checkpoints
+*.pth
+*.pt
+*.onnx
+
+# Raw datasets & patient records
+*.xlsx
+*.zip
+*.jpg
+__pycache__/
+.env
+media/
