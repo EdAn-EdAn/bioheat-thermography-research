@@ -2,6 +2,10 @@
 
 
 
+
+
+
+
 <p align="center">
   <img src="hero_banner.svg" alt="Physics-Informed Breast Cancer Thermography Hero" width="100%" />
 </p>
@@ -16,7 +20,7 @@
 
 ## Video Explainer & Visual Proof
 
-https://github.com/user-attachments/assets/fad5d1c2-253f-4b4e-99cb-97fca347160b
+https://github.com/user-attachments/assets/0a7cdffb-3b1f-449b-a4da-8f016641079f
 
 <p align="center">
   <img src="performance_metrics.svg" alt="Validation and Clinical Correlation Summary" width="100%" />
